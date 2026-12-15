@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="340" viewBox="0 0 850 340" role="img" aria-label="BookHive: React frontend, Go API and SQLite storing reading lists">
+<title>BookHive: React frontend, Go API and SQLite storing reading lists</title>
+<defs>
+  <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#bc8cff"/><stop offset="1" stop-color="#39c5cf"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="849" height="339" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start" >BookHive · one place for what you read, want and borrow</text><text x="24" y="58" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8b949e" font-weight="normal" text-anchor="start" >Pick a book in the React app; the Go API stores it on your shelf behind JWT auth.</text>
+<rect x="24" y="80" width="220" height="56" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="40" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >React 19 SPA</text>
+<text x="40" y="124" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8b949e" font-weight="normal" text-anchor="start" >Vite · Tailwind · Router 7</text>
+<rect x="315" y="80" width="220" height="56" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="331" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >Go API</text>
+<text x="331" y="124" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8b949e" font-weight="normal" text-anchor="start" >Gin · JWT · bcrypt</text>
+<rect x="606" y="80" width="220" height="56" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="622" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3" font-weight="600" text-anchor="start" >SQLite</text>
+<text x="622" y="124" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8b949e" font-weight="normal" text-anchor="start" >GORM models</text>
+<path d="M244,108 H315 M535,108 H606" stroke="#30363d" stroke-width="2"/>
+<rect x="24" y="170" width="300" height="150" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="40" y="194" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start" >Catalogue</text>
+<rect x="400" y="170" width="426" height="150" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="416" y="194" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="start" >My lists</text>
+<text x="490" y="214" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#3fb950" font-weight="600" text-anchor="middle" >Read</text>
+<line x1="445" y1="306" x2="535" y2="306" stroke="#30363d" stroke-width="3"/>
+<text x="613" y="214" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#58a6ff" font-weight="600" text-anchor="middle" >Wishlist</text>
+<line x1="568" y1="306" x2="658" y2="306" stroke="#30363d" stroke-width="3"/>
+<text x="736" y="214" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#bc8cff" font-weight="600" text-anchor="middle" >Borrowed</text>
+<line x1="691" y1="306" x2="781" y2="306" stroke="#30363d" stroke-width="3"/>
+<rect x="156" y="216" width="24" height="86" rx="3" fill="#7ee787" opacity="0.85"/>
+<rect x="188" y="216" width="24" height="86" rx="3" fill="#ff7b72" opacity="0.85"/>
+<rect x="220" y="216" width="24" height="86" rx="3" fill="#e3b341" opacity="0.85"/>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M244,108 H315" keyPoints="0;0;1;1" keyTimes="0;0.04;0.08;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.04;0.05;0.08;0.09;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M535,108 H606" keyPoints="0;0;1;1" keyTimes="0;0.09;0.13;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.09;0.1;0.13;0.14;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M606,108 H535" keyPoints="0;0;1;1" keyTimes="0;0.14;0.18;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.14;0.15;0.18;0.19;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M315,108 H244" keyPoints="0;0;1;1" keyTimes="0;0.19;0.23;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.19;0.2;0.23;0.24;1" dur="12s" repeatCount="indefinite" /></circle>
+<rect x="60" y="216" width="24" height="86" rx="3" fill="#d2a8ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -10;418 -6;418 4;418 4;0 0;0 0" keyTimes="0;0.23;0.25;0.31;0.33;0.92;0.93;1" dur="12s" repeatCount="indefinite"/></rect>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M244,108 H315" keyPoints="0;0;1;1" keyTimes="0;0.28;0.32;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.29;0.32;0.33;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M535,108 H606" keyPoints="0;0;1;1" keyTimes="0;0.33;0.37;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.34;0.37;0.38;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M606,108 H535" keyPoints="0;0;1;1" keyTimes="0;0.38;0.42;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.38;0.39;0.42;0.43;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M315,108 H244" keyPoints="0;0;1;1" keyTimes="0;0.43;0.47;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.43;0.44;0.47;0.48;1" dur="12s" repeatCount="indefinite" /></circle>
+<rect x="92" y="216" width="24" height="86" rx="3" fill="#79c0ff" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -10;509 -6;509 4;509 4;0 0;0 0" keyTimes="0;0.47;0.49;0.55;0.57;0.92;0.93;1" dur="12s" repeatCount="indefinite"/></rect>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M244,108 H315" keyPoints="0;0;1;1" keyTimes="0;0.52;0.56;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.52;0.53;0.56;0.57;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#58a6ff" opacity="0"><animateMotion path="M535,108 H606" keyPoints="0;0;1;1" keyTimes="0;0.57;0.61;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.57;0.58;0.61;0.62;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M606,108 H535" keyPoints="0;0;1;1" keyTimes="0;0.62;0.66;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.62;0.63;0.66;0.67;1" dur="12s" repeatCount="indefinite" /></circle>
+<circle r="5" fill="#3fb950" opacity="0"><animateMotion path="M315,108 H244" keyPoints="0;0;1;1" keyTimes="0;0.67;0.71;1" calcMode="linear" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.67;0.68;0.71;0.72;1" dur="12s" repeatCount="indefinite" /></circle>
+<rect x="124" y="216" width="24" height="86" rx="3" fill="#ffa657" opacity="0.85"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -10;600 -6;600 4;600 4;0 0;0 0" keyTimes="0;0.71;0.73;0.79;0.81;0.92;0.93;1" dur="12s" repeatCount="indefinite"/></rect>
+</svg>

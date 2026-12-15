@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="290" viewBox="0 0 850 290" role="img" aria-label="AI Skin Analyzer: image classification pipeline with CNNs">
+<title>AI Skin Analyzer: image classification pipeline with CNNs</title>
+<defs>
+  <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#bc8cff"/><stop offset="1" stop-color="#39c5cf"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="849" height="289" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#e6edf3" font-weight="600" text-anchor="start" >AI Skin Analyzer · from a skin image to a predicted class</text><text x="24" y="58" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8b949e" font-weight="normal" text-anchor="start" >Team ML project: convolutional networks (ResNet, EfficientNet) learn visual patterns that separate the classes.</text>
+<rect x="24" y="96" width="18" height="18" rx="2" fill="#c68642"/>
+<rect x="44" y="96" width="18" height="18" rx="2" fill="#a0662f"/>
+<rect x="64" y="96" width="18" height="18" rx="2" fill="#b5733a"/>
+<rect x="84" y="96" width="18" height="18" rx="2" fill="#7a4520"/>
+<rect x="104" y="96" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="124" y="96" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="24" y="116" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="44" y="116" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="64" y="116" width="18" height="18" rx="2" fill="#c68642"/>
+<rect x="84" y="116" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="104" y="116" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="124" y="116" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="24" y="136" width="18" height="18" rx="2" fill="#a0662f"/>
+<rect x="44" y="136" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="64" y="136" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="84" y="136" width="18" height="18" rx="2" fill="#b5733a"/>
+<rect x="104" y="136" width="18" height="18" rx="2" fill="#b5733a"/>
+<rect x="124" y="136" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="24" y="156" width="18" height="18" rx="2" fill="#a0662f"/>
+<rect x="44" y="156" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="64" y="156" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="84" y="156" width="18" height="18" rx="2" fill="#b5733a"/>
+<rect x="104" y="156" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="124" y="156" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="24" y="176" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="44" y="176" width="18" height="18" rx="2" fill="#a0662f"/>
+<rect x="64" y="176" width="18" height="18" rx="2" fill="#7a4520"/>
+<rect x="84" y="176" width="18" height="18" rx="2" fill="#7a4520"/>
+<rect x="104" y="176" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="124" y="176" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="24" y="196" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="44" y="196" width="18" height="18" rx="2" fill="#e0ac69"/>
+<rect x="64" y="196" width="18" height="18" rx="2" fill="#b5733a"/>
+<rect x="84" y="196" width="18" height="18" rx="2" fill="#8d5524"/>
+<rect x="104" y="196" width="18" height="18" rx="2" fill="#a0662f"/>
+<rect x="124" y="196" width="18" height="18" rx="2" fill="#8d5524"/>
+<circle cx="92" cy="148" r="16" fill="#5a2d12" opacity="0.8"/>
+<rect x="22" y="96" width="122" height="3" fill="#39c5cf" opacity="0.9"><animate attributeName="y" values="96;213;96;96" keyTimes="0;0.15;0.16;1" dur="8s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0;0.01;0.15;0.16;1" dur="8s" repeatCount="indefinite" /></rect>
+<text x="84" y="236" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="middle" >input image</text>
+<rect x="178" y="116" width="120" height="80" rx="8" fill="#161b22" stroke="#30363d" />
+<text x="238" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="600" text-anchor="middle" >preprocess</text>
+<text x="238" y="158" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="middle" >resize</text>
+<text x="238" y="172" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="middle" >normalise</text>
+<text x="238" y="186" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e" font-weight="normal" text-anchor="middle" >augment</text>
+<rect x="334" y="96.0" width="30" height="120" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#161b22;#bc8cff;#161b22;#161b22" keyTimes="0;0.22;0.25;0.31;1" dur="8s" repeatCount="indefinite" /></rect>
+<rect x="380" y="106.0" width="30" height="100" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#161b22;#bc8cff;#161b22;#161b22" keyTimes="0;0.29;0.32;0.38;1" dur="8s" repeatCount="indefinite" /></rect>
+<rect x="426" y="116.0" width="30" height="80" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#161b22;#bc8cff;#161b22;#161b22" keyTimes="0;0.36;0.39;0.45;1" dur="8s" repeatCount="indefinite" /></rect>
+<rect x="472" y="126.0" width="30" height="60" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#161b22;#bc8cff;#161b22;#161b22" keyTimes="0;0.43;0.46;0.52;1" dur="8s" repeatCount="indefinite" /></rect>
+<rect x="518" y="136.0" width="30" height="40" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#161b22;#bc8cff;#161b22;#161b22" keyTimes="0;0.5;0.53;0.59;1" dur="8s" repeatCount="indefinite" /></rect>
+<text x="430" y="236" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="middle" >CNN backbone · ResNet / EfficientNet</text>
+<path d="M150,156 H176" stroke="#30363d" stroke-width="2"/><path d="M170,151 L176,156 L170,161" fill="none" stroke="#30363d" stroke-width="2"/>
+<path d="M300,156 H330" stroke="#30363d" stroke-width="2"/><path d="M324,151 L330,156 L324,161" fill="none" stroke="#30363d" stroke-width="2"/>
+<path d="M562,156 H600" stroke="#30363d" stroke-width="2"/><path d="M594,151 L600,156 L594,161" fill="none" stroke="#30363d" stroke-width="2"/>
+<text x="612" y="100" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start" >softmax</text>
+<text x="612" y="132" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start" >class 1</text>
+<rect x="680" y="118" width="140" height="20" rx="4" fill="#161b22" stroke="#30363d" />
+<rect x="680" y="118" height="20" rx="4" fill="#8b949e" width="0"><animate attributeName="width" values="0;0;17;17;0;0" keyTimes="0;0.6;0.72;0.94;0.97;1" dur="8s" repeatCount="indefinite" /></rect>
+<text x="612" y="166" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start" >class 2</text>
+<rect x="680" y="152" width="140" height="20" rx="4" fill="#161b22" stroke="#30363d" />
+<rect x="680" y="152" height="20" rx="4" fill="#3fb950" width="0"><animate attributeName="width" values="0;0;99;99;0;0" keyTimes="0;0.6;0.72;0.94;0.97;1" dur="8s" repeatCount="indefinite" /></rect>
+<text x="612" y="200" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start" >class 3</text>
+<rect x="680" y="186" width="140" height="20" rx="4" fill="#161b22" stroke="#30363d" />
+<rect x="680" y="186" height="20" rx="4" fill="#8b949e" width="0"><animate attributeName="width" values="0;0;24;24;0;0" keyTimes="0;0.6;0.72;0.94;0.97;1" dur="8s" repeatCount="indefinite" /></rect>
+<text x="612" y="236" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#3fb950" font-weight="600" text-anchor="start" opacity="0">→ predicted: class 2<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.74;0.75;0.94;0.95;1" dur="8s" repeatCount="indefinite" /></text>
+<text x="24" y="272" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#8b949e" font-weight="normal" text-anchor="start" >Illustrative only: class names and scores are placeholders, not model results.</text>
+</svg>

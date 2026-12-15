@@ -1,8 +1,5 @@
-<h1 align="center">Yousuf Ibrahim</h1>
-
 <p align="center">
-  <b>CSE undergrad · Backend-focused developer · Competitive programmer</b><br/>
-  <sub>Building backend systems and sharpening algorithms, one problem at a time.</sub>
+  <img src="./assets/header.svg" width="100%" alt="Yousuf Ibrahim: CSE student, backend developer and competitive programmer" />
 </p>
 
 <p align="center">
@@ -101,11 +98,15 @@ motto      → Be Consistent; Stay Hungry.
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Neon" />
 
-A REST backend where organizers publish events and attendees search, book and cancel tickets.
+<img src="./assets/eventhive.svg" width="100%" alt="Animation: two attendees book the last seats at once; a PostgreSQL row lock lets one commit and rejects the other" />
 
-- **Auth & RBAC**: bcrypt-hashed passwords, JWT sessions, and `attendee` / `organizer` roles enforced by middleware. Owners alone can edit or delete their events.
-- **Seat consistency under concurrency**: bookings and cancellations run in PostgreSQL transactions with `SELECT … FOR UPDATE` row locks, so seats can't be oversold.
-- **Raw SQL, no ORM**: the native `pg` driver, relational schema (users → events → bookings) and business rules such as no booking past events, no cutting seats below tickets sold, and no deleting events with confirmed bookings.
+**Problem.** Ticket booking breaks in two places. When two people book the last seats at the same moment, code that reads the seat count and then writes it back can sell seats that don't exist. And without proper access control, anyone could edit or delete someone else's event.
+
+**What I built.** A REST backend where organizers publish events and attendees search, book and cancel tickets.
+
+- **No overselling:** each booking and cancellation runs in a PostgreSQL transaction with `SELECT … FOR UPDATE`, so concurrent requests for the same event wait their turn and the seat count stays correct.
+- **Auth & RBAC:** bcrypt-hashed passwords and JWT sessions. Middleware enforces the `attendee` / `organizer` roles, and only an event's owner can change or delete it.
+- **Business rules in SQL:** native `pg` driver with no ORM, and a relational schema (users → events → bookings). It blocks booking past events, cutting seats below tickets sold, and deleting events with confirmed bookings.
 - Modular `auth / event / booking` structure, centralized error handling and a consistent response format.
 
 #### BookHive &nbsp;·&nbsp; full-stack reading companion
@@ -116,17 +117,15 @@ A REST backend where organizers publish events and attendees search, book and ca
 <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/Go%20API-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
 
-Discover books, keep **Read / Wishlist / Borrowed** lists, visualize reading progress with charts, and share books with the community to lend, sell or donate.
+<img src="./assets/bookhive.svg" width="100%" alt="Animation: books move from the catalogue into Read, Wishlist and Borrowed lists via the Go API" />
 
-- React 19 + React Router 7 SPA with protected routes, context-based auth and toast feedback
-- Reading stats visualized with Recharts
-- Backed by a small Go (Gin + GORM + SQLite) API with JWT authentication
+**Problem.** Readers lose track of what they've finished, what they want to read next and what they've borrowed. Meanwhile, books they no longer need sit unused on a shelf.
 
-#### CCNIT Academy &nbsp;·&nbsp; educational web project
+**What I built.** A reading companion with personal shelves and a community space for passing books on.
 
-<a href="https://ccnit-academy.vercel.app"><img src="https://img.shields.io/badge/Live%20Site-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
-
-A web platform for an educational institute, deployed on Vercel.
+- **Personal lists:** mark any book as *Read*, *Wishlist* or *Borrowed*, synced to your account, with reading stats charted in Recharts.
+- **Community:** share books to lend, sell or donate, filtered by type, condition and genre.
+- **Full stack:** a React 19 + React Router 7 SPA with protected routes, backed by a Go (Gin + GORM + SQLite) API with bcrypt and JWT auth.
 
 #### AI Skin Analyzer &nbsp;·&nbsp; team ML project
 
@@ -134,7 +133,21 @@ A web platform for an educational institute, deployed on Vercel.
 <img src="https://img.shields.io/badge/Deep%20Learning-CNN-161b22?style=flat-square" alt="CNN" />
 <img src="https://img.shields.io/badge/ResNet%20%C2%B7%20EfficientNet-161b22?style=flat-square" alt="ResNet, EfficientNet" />
 
-A team project on skin image classification with convolutional neural networks, working with ResNet and EfficientNet architectures. It was my hands-on introduction to deep learning.
+<img src="./assets/skin-analyzer.svg" width="100%" alt="Animation: a skin image goes through preprocessing and CNN layers to a softmax prediction" />
+
+**Problem.** Telling skin conditions apart from a photo takes trained eyes. The project explores whether a neural network can learn to sort skin images into categories automatically.
+
+**What we built.** An image-classification pipeline in Python using convolutional neural networks, built on ResNet and EfficientNet architectures. It was my hands-on introduction to deep learning as part of a team.
+
+#### CCNIT Academy &nbsp;·&nbsp; educational web project
+
+<a href="https://ccnit-academy.vercel.app"><img src="https://img.shields.io/badge/Live%20Site-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
+
+<img src="./assets/ccnit.svg" width="100%" alt="Animation: visitor journey from landing page to contacting the academy" />
+
+**Problem.** An educational institute needs a public home online where prospective students can see what it offers and how to get in touch.
+
+**What I built.** A web platform for the academy, deployed on Vercel.
 
 ---
 
@@ -142,16 +155,14 @@ A team project on skin image classification with convolutional neural networks, 
 
 Competitive programming is how I train thinking under constraints. My long-term target is **Expert on Codeforces**.
 
+<img src="./assets/cp-loop.svg" width="100%" alt="Animation: the read, observe, model, code, test, submit loop, plus the Codeforces rank ladder with Expert as the goal" />
+
 <p>
   <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dyousuf_25&query=%24.result%5B0%5D.rating&label=Codeforces%20rating&style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0d1117&color=1f6feb" alt="Codeforces rating (live)" /></a>
   <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dyousuf_25&query=%24.result%5B0%5D.maxRating&label=max&style=for-the-badge&labelColor=0d1117&color=30363d" alt="Codeforces max rating (live)" /></a>
   <a href="https://leetcode.com/u/yousuf-2004/"><img src="https://img.shields.io/badge/LeetCode-yousuf--2004-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
   <a href="https://vjudge.net/user/C231162"><img src="https://img.shields.io/badge/VJudge-C231162-0d1117?style=for-the-badge&logo=v&logoColor=white" alt="VJudge" /></a>
 </p>
-
-**What I practice regularly**
-
-`Arrays & Strings` `Binary Search` `Recursion & Backtracking` `Trees & Graphs` `BFS / DFS` `Dynamic Programming` `Number Theory` `Bit Manipulation` `STL`
 
 <a href="https://leetcode.com/u/yousuf-2004/">
   <img src="https://leetcard.jacoblin.cool/yousuf-2004?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" width="420" />
