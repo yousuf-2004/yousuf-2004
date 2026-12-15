@@ -1,28 +1,205 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yousuf-2004"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=yousuf-2004&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118613262%3Fu%3D7649e54a177160d57c6fc56327005512a68bf237%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=yousuf-2004&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118613262%3Fu%3D7649e54a177160d57c6fc56327005512a68bf237%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Yousuf Ibrahim's projects" />
-</picture></a>
+<h1 align="center">Yousuf Ibrahim</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=yousuf-2004&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=yousuf-2004&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+<p align="center">
+  <b>CSE undergrad · Backend-focused developer · Competitive programmer</b><br/>
+  <sub>Building backend systems and sharpening algorithms, one problem at a time.</sub>
+</p>
 
-<a href="https://github.com/yousuf-2004">GitHub</a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Bangladesh-0d1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Bangladesh" />
+  <img src="https://img.shields.io/badge/CSE%20%40%20IIUC-3rd%20Year-0d1117?style=flat-square&logo=bookstack&logoColor=white" alt="3rd-year CSE at IIUC" />
+  <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/Codeforces-yousuf__25-0d1117?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://www.linkedin.com/in/yousufibrahim-175735231"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=yousuf-2004&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=yousuf-2004&mode=dark&v=2026-11-11" width="100%" alt="About Yousuf Ibrahim: Open-source maintainer" />
-</picture>
+---
 
-### Up close
+### `$ whoami`
 
-<a href="https://github.com/yousuf-2004/yousuf-2004-Event-Management"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=0&r=yousuf-2004-Event-Management&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=0&r=yousuf-2004-Event-Management&mode=dark&v=2026-11-11" width="49%" alt="yousuf-2004-Event-Management: " /></picture></a> <a href="https://github.com/yousuf-2004/Typescript-fundamentals-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=1&r=Typescript-fundamentals-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=1&r=Typescript-fundamentals-&mode=dark&v=2026-11-11" width="49%" alt="Typescript-fundamentals-: " /></picture></a>
-<a href="https://github.com/yousuf-2004/portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=2&r=portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=2&r=portfolio&mode=dark&v=2026-11-11" width="49%" alt="portfolio: " /></picture></a> <a href="https://github.com/yousuf-2004/bookhive"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=3&r=bookhive&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=yousuf-2004&i=3&r=bookhive&mode=dark&v=2026-11-11" width="49%" alt="bookhive: " /></picture></a>
+I'm a third-year **Computer Science & Engineering** student at **International Islamic University Chittagong (IIUC)**, working toward becoming a software engineer who can build reliable systems and work on engineering teams anywhere in the world.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=yousuf-2004&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=yousuf-2004&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+Most of my time goes into two things:
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yousuf-2004">GitSkins</a></sub>
+- **Solving algorithmic problems in C++**. My [solutions archive](https://github.com/yousuf-2004/competitive-programming) has 800+ accepted solutions from Codeforces, CSES, LeetCode, VJudge and others.
+- **Building backends**. REST APIs with TypeScript, Express and PostgreSQL, with attention to auth, data integrity and clean module boundaries.
+
+I'd rather understand *why* a solution works than collect frameworks. Fundamentals first, then tools.
+
+```txt
+focus      → DSA · backend engineering · system design
+learning   → backend architecture · AI agents & automation
+goal       → Codeforces Expert · software engineer, internationally
+motto      → Be Consistent; Stay Hungry.
+```
+
+---
+
+### Tech Stack
+
+<sub>What I actively build with:</sub>
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,cs,ts,js&theme=dark" alt="C++, C#, TypeScript, JavaScript" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres&theme=dark" alt="Node.js, Express, PostgreSQL" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Neon-Postgres-0d1117?style=flat-square&logo=postgresql&logoColor=00E599" alt="Neon" />
+  <img src="https://img.shields.io/badge/JWT-Auth-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/RBAC-Authorization-0d1117?style=flat-square&logo=letsencrypt&logoColor=white" alt="RBAC" />
+  <img src="https://img.shields.io/badge/REST-APIs-0d1117?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind&theme=dark" alt="React, Vite, HTML, CSS, Tailwind" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,sublime&theme=dark" alt="Git, GitHub, VS Code, Sublime Text" />
+</p>
+
+**CS Fundamentals**
+
+`Data Structures & Algorithms` `Object-Oriented Programming` `SOLID Principles` `DBMS` `Operating Systems` `Problem Solving`
+
+<sub>TypeScript and JavaScript are still areas I'm actively deepening. I use them in real projects but don't consider myself an expert yet.</sub>
+
+---
+
+### Currently Exploring
+
+<sub>Learning in progress, not claimed as expertise:</sub>
+
+<p>
+  <img src="https://img.shields.io/badge/System%20Design-learning-161b22?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="System Design" />
+  <img src="https://img.shields.io/badge/Backend%20Architecture-learning-161b22?style=flat-square&logo=serverless&logoColor=white" alt="Backend Architecture" />
+  <img src="https://img.shields.io/badge/Scalable%20Systems-learning-161b22?style=flat-square&logo=kubernetes&logoColor=white" alt="Scalable Systems" />
+  <img src="https://img.shields.io/badge/Python-learning-161b22?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/AI%20Agents-learning-161b22?style=flat-square&logo=openaigym&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/n8n-AI%20Automation-161b22?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+</p>
+
+---
+
+### Featured Projects
+
+#### EventHive API &nbsp;·&nbsp; event & ticket booking backend
+
+<a href="https://github.com/yousuf-2004/yousuf-2004-Event-Management"><img src="https://img.shields.io/badge/Source-0d1117?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://event-hive-three-xi.vercel.app/"><img src="https://img.shields.io/badge/Live%20API-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Live API" /></a>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Express%205-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black" alt="Neon" />
+
+A REST backend where organizers publish events and attendees search, book and cancel tickets.
+
+- **Auth & RBAC**: bcrypt-hashed passwords, JWT sessions, and `attendee` / `organizer` roles enforced by middleware. Owners alone can edit or delete their events.
+- **Seat consistency under concurrency**: bookings and cancellations run in PostgreSQL transactions with `SELECT … FOR UPDATE` row locks, so seats can't be oversold.
+- **Raw SQL, no ORM**: the native `pg` driver, relational schema (users → events → bookings) and business rules such as no booking past events, no cutting seats below tickets sold, and no deleting events with confirmed bookings.
+- Modular `auth / event / booking` structure, centralized error handling and a consistent response format.
+
+#### BookHive &nbsp;·&nbsp; full-stack reading companion
+
+<a href="https://github.com/yousuf-2004/bookhive"><img src="https://img.shields.io/badge/Source-0d1117?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+<img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Go%20API-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+
+Discover books, keep **Read / Wishlist / Borrowed** lists, visualize reading progress with charts, and share books with the community to lend, sell or donate.
+
+- React 19 + React Router 7 SPA with protected routes, context-based auth and toast feedback
+- Reading stats visualized with Recharts
+- Backed by a small Go (Gin + GORM + SQLite) API with JWT authentication
+
+#### CCNIT Academy &nbsp;·&nbsp; educational web project
+
+<a href="https://ccnit-academy.vercel.app"><img src="https://img.shields.io/badge/Live%20Site-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Live Site" /></a>
+
+A web platform for an educational institute, deployed on Vercel.
+
+#### AI Skin Analyzer &nbsp;·&nbsp; team ML project
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Deep%20Learning-CNN-161b22?style=flat-square" alt="CNN" />
+<img src="https://img.shields.io/badge/ResNet%20%C2%B7%20EfficientNet-161b22?style=flat-square" alt="ResNet, EfficientNet" />
+
+A team project on skin image classification with convolutional neural networks, working with ResNet and EfficientNet architectures. It was my hands-on introduction to deep learning.
+
+---
+
+### Competitive Programming
+
+Competitive programming is how I train thinking under constraints. My long-term target is **Expert on Codeforces**.
+
+<p>
+  <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dyousuf_25&query=%24.result%5B0%5D.rating&label=Codeforces%20rating&style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0d1117&color=1f6feb" alt="Codeforces rating (live)" /></a>
+  <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dyousuf_25&query=%24.result%5B0%5D.maxRating&label=max&style=for-the-badge&labelColor=0d1117&color=30363d" alt="Codeforces max rating (live)" /></a>
+  <a href="https://leetcode.com/u/yousuf-2004/"><img src="https://img.shields.io/badge/LeetCode-yousuf--2004-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://vjudge.net/user/C231162"><img src="https://img.shields.io/badge/VJudge-C231162-0d1117?style=for-the-badge&logo=v&logoColor=white" alt="VJudge" /></a>
+</p>
+
+**What I practice regularly**
+
+`Arrays & Strings` `Binary Search` `Recursion & Backtracking` `Trees & Graphs` `BFS / DFS` `Dynamic Programming` `Number Theory` `Bit Manipulation` `STL`
+
+<a href="https://leetcode.com/u/yousuf-2004/">
+  <img src="https://leetcard.jacoblin.cool/yousuf-2004?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" width="420" />
+</a>
+
+---
+
+### How I Learn
+
+> **Consistency over motivation.** Showing up daily beats waiting to feel ready.
+>
+> **Fundamentals before frameworks.** Frameworks change; data structures, databases and OS concepts don't.
+>
+> **Build to learn.** Real projects expose the gaps that tutorials hide.
+>
+> **Understand the logic, don't memorize solutions.** If I can't re-derive it, I haven't learned it.
+>
+> **Become a better engineer, not a longer list of technologies.**
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yousuf-2004&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousuf-2004&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6" alt="Top languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yousuf-2004&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" alt="GitHub streak" />
+</p>
+
+---
+
+### Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/yousufibrahim-175735231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yousufibrahim8710@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://codeforces.com/profile/yousuf_25"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/u/yousuf-2004/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+</p>
+
+Open to internships, collaboration on backend projects, and conversations about algorithms or system design.
+
+---
+
+<p align="center">
+  <b>Be Consistent; Stay Hungry.</b><br/>
+  <sub>Every accepted solution is a small proof that tomorrow's problem is solvable too.</sub>
+</p>
